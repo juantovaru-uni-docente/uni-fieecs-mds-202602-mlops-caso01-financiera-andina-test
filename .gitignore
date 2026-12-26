@@ -221,3 +221,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ==================================================
+# UNI MLOps - Financiera Andina
+# ==================================================
+
+# Environment variables and secrets
+.env.*
+!.env.example
+!.env.template
+
+# Generated ML artifacts
+/reports/
+/models/
+
+# Generated datasets
+/data/processed/
+/data/production/
